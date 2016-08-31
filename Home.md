@@ -12,22 +12,22 @@
         * Run the batch with "foot" parameter as "sedbatch foot" from the Windows command line.
 
 
-* The template uses difficulty rating [SAC scale](https://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) for hiking. In case of missing SAC rating, but MTB scale rating is available, it estimates SAC scale from [MTB scale](https://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6).
+* The template uses difficulty rating [SAC T scale](https://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) for hiking. In case of missing SAC rating, but MTB scale rating is available, it estimates SAC scale from [MTB scale](https://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6).
 
 
 |Profile or purpose    |What to change                   |Comment                                              |
 |----------------------|---------------------------------|-----------------------------------------------------|
-|Walking               |assign   SAC_scale_limit     1   | to safe space, for the following profiles           |
+|Walking               |assign   SAC_scale_limit     1   | *) to safe space, for the following profiles           |
 |                      |assign   SAC_scale_preferred 0   | it is written like limit 1 / preferred 0            |
 |Walking-wet           |assign   iswet 1                 | additionally to Walking, applicable to below as well|
 |IHR                   |hiking_routes_preference  0.00   |Ignore Hiking Routes, useful e.g. in cities. |
 |FHR                   |hiking_routes_preference  0.60   |Follow Hiking Routes, strong hiking route preference |
 |SHR                   |hiking_routes_preference  20     |Stick to Hiking Routes, but allowing a fallback.     |
-|Hiking                |limit 2 / preferred 1            |                                                     |
-|Mountain-hiking       |limit 3 / preferred 1            | Mountain/Alpine Hiking profile limites tweaked      |
-|Alpine-Easy           |limit 4 / preferred 2            |                                                     |
-|Alpine-Demanding      |limit 5 / preferred 3            |                                                     |
-|Alpine-Difficult      |limit 6 / preferred 4            |                                                     |
+|Hiking                |limit 2 / preferred 1            | *)                                                    |
+|Mountain-hiking       |limit 3 / preferred 1            | *) 
+|Alpine-Easy           |limit 4 / preferred 2            | *)                                                     |
+|Alpine-Demanding      |limit 5 / preferred 3            | *)                                                     |
+|Alpine-Difficult      |limit 6 / preferred 4            | *)                                                     |
 
 |"Unpaved"             |assign Offroad_factor 0.5 .. 3   |[See MTB profiles](https://github.com/poutnikl/Brouter-profiles/wiki/Trekking-MTB-Profiles---legend)                                                     |
 |"Paths"               |assign path_preference 5 .. 20   |Progressively penalizes ways different to paths      |
@@ -37,6 +37,3 @@
 * See more at 
     * [Brouter-profiles](https://github.com/poutnikl/Brouter-profiles) and
     * [Brouter profiles wiki pages](https://github.com/poutnikl/Brouter-profiles/wiki)
-    
-
-
