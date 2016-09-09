@@ -22,7 +22,7 @@
 |Walking-wet           |assign   iswet 1                 | additionally to Walking, applicable to below as well|
 |(default)utes         |hiking_routes_preference  0.20   |all purpose mild preferring marked Hiking Routes, marked 6 km = unmarked 5 km |
 |SHRP                  |hiking_routes_preference  0.6    |Strong Hiking Routes Preference, 8 km marked=5 km unmarked |
-|VSHRP                  |hiking_routes_preference  2.0    |VEry Strong Hiking Routes Preference, 15 km marked=5 km unmarked. |
+|VSHRP                  |hiking_routes_preference  2.0    |Very Strong Hiking Routes Preference, 15 km marked=5 km unmarked. |
 |NHRP                  |hiking_routes_preference  0.00   |Useful for non hiking cases|
 |Hiking                |limit 2 / preferred 1            | *)                                                    |
 |Mountain-hiking       |limit 3 / preferred 1            | *) 
