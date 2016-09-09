@@ -20,9 +20,10 @@
 |Walking               |assign   SAC_scale_limit     1   | *) to safe space, for the following profiles           |
 |                      |assign   SAC_scale_preferred 0   | it is written like limit 1 / preferred 0            |
 |Walking-wet           |assign   iswet 1                 | additionally to Walking, applicable to below as well|
-|IHR                   |hiking_routes_preference  0.00   |Ignore Hiking Routes, useful e.g. in cities. |
-|FHR                   |hiking_routes_preference  0.60   |Follow Hiking Routes, strong hiking route preference |
-|SHR                   |hiking_routes_preference  20     |Stick to Hiking Routes, but allowing a fallback.     |
+|(default)utes         |hiking_routes_preference  0.20   |all purpose mild preferring marked Hiking Routes, marked 6 km = unmarked 5 km |
+|SHRP                  |hiking_routes_preference  0.6    |Strong Hiking Routes Preference, 8 km marked=5 km unmarked |
+|VSHRP                  |hiking_routes_preference  2.0    |VEry Strong Hiking Routes Preference, 15 km marked=5 km unmarked. |
+|NHRP                  |hiking_routes_preference  0.00   |Useful for non hiking cases|
 |Hiking                |limit 2 / preferred 1            | *)                                                    |
 |Mountain-hiking       |limit 3 / preferred 1            | *) 
 |Alpine-Easy           |limit 4 / preferred 2            | *)                                                     |
