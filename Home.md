@@ -1,11 +1,12 @@
 ### Hiking-Poutnik profile template
 
-* This is a development version of Hiking profile template, that may be a head of the released [Hiking profiles](https://github.com/poutnikl/Brouter-profiles/tree/master/HikeProfiles). It very obsolete version is present on the Brouter-web as [Hiking-beta profile](http://brouter.de/brouter/profiles2/hiking-beta.brf) ( but not in Brouter application ).
+* This repository does not contain [Hiking profiles](https://github.com/poutnikl/Brouter-profiles/tree/master/HikeProfiles), released for the end user usage. It focuses on the development of the Hiking profile template, used for the derivation of the above profiles ( from the Master branch). The Develop branch is usually ahead, containing some new or experimental features.
+
+* The very obsolete version of the profile based on this template is present on the Brouter-web as [Hiking-beta profile](http://brouter.de/brouter/profiles2/hiking-beta.brf) ( but not in Brouter application ).
 
 * You can derive full list of generated profiles from this [Template file](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf) according the guide [Getting Profiles](https://github.com/poutnikl/Brouter-profiles/wiki/Getting-profiles)
 
-* The template uses difficulty rating [SAC T scale](https://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) for hiking. In case of missing SAC rating, but MTB scale rating is available, it estimates SAC scale from [MTB scale](https://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6).
-
+* For the mountain hiking, the template uses alpine difficulty rating [SAC T scale](https://wiki.openstreetmap.org/wiki/Key:sac_scale#Values), if available. Otherwise it tries to imply SAC rating from eventually present [MTB scale](https://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) rating. 
 
 |Profile or purpose    |What to change                   |Comment                                              |
 |----------------------|---------------------------------|-----------------------------------------------------|
