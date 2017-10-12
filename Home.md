@@ -19,7 +19,7 @@
 |Nordic_Walkings       |assign Offroad_factor 1.0        |Stronger preference of unpaved ways                  
 
 * **Custom outdoor use**
-
+It may not be possible to fit your priorities, so it is highly recommened to experiment with the below parameters and to upload profile to [Brouter web client](http://brouter.de/brouter-web/) to be tested on the familiar routes.
 
 |Parameter|Comment                                              
 |----------------------|-----------------------------------------------------------|
