@@ -25,8 +25,8 @@
 |----------------------|-----------------------------------------------------------|
 |SAC_scale_limit         |Use optimal scale value for your purpose |
 |SAC_scale_preferred     |Use optimal scale value for your purpose |
-|Offroad_factor          | Use values >0 and <=3 to prefer unpaved ways and to penalize paved ways /roads. It also decreases the effect of elevation evaluation     |
-|path_preference         |Similar as Offroad factor, but focuses on OSM ways classes, Use values 5-20      |
+|Offroad_factor          | Use values 0.5 - 2.5 to prefer unpaved ways and to penalize paved ways /roads. It also decreases the effect of elevation evaluation     |
+|path_preference         |Similar as Offroad factor, but focuses on OSM ways classes, Use values 2-20      |
 |hiking_routes_preference| See marked route table below   |
 
 
