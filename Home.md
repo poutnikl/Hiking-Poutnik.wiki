@@ -6,26 +6,39 @@
 
 * You can derive full list of generated profiles from this [Template file](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf) according the guide [Getting Profiles](https://github.com/poutnikl/Brouter-profiles/wiki/Getting-profiles)
 
-* For the mountain hiking, the template uses alpine difficulty rating [SAC T scale](https://wiki.openstreetmap.org/wiki/Key:sac_scale#Values), if available. Otherwise it tries to imply SAC rating from eventually present [MTB scale](https://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) rating. 
-
 |Profile or purpose    |What to change                   |Comment                                              |
 |----------------------|---------------------------------|-----------------------------------------------------|
 |Walking               |assign   SAC_scale_limit     1   | *) to safe space, for the following profiles           |
 |                      |assign   SAC_scale_preferred 0   | it is written like limit 1 / preferred 0            |
 |Walking-wet           |assign   iswet 1                 | additionally to Walking, applicable to below as well|
+|Hiking                |limit 2 / preferred 1            | *)                                                                                                    |
+|"Unpaved"             |assign Offroad_factor 0.5 .. 3   |[See MTB profiles](https://github.com/poutnikl/Brouter-profiles/wiki/Trekking-MTB-Profiles---legend)                                                     |
+|"Paths"               |assign path_preference 5 .. 20   |Progressively penalizes ways different to paths      |
+|Nordic_Walkings       |assign Offroad_factor 1.0        |Stronger preference of unpaved ways                  |
+
+
+* Regarding preferences of the **marked hiking routes**, see this table:    
+You can use either ready to use XXHRP profiles, or experiment with manual settings.
+
+
+|Profile or purpose    |What to change                   |Comment                                              |
+|----------------------|---------------------------------|-----------------------------------------------------|
 |Marked route preference default|hiking_routes_preference  0.20   |all purpose mild preferring marked Hiking Routes, marked 6 km = unmarked 5 km |
-|SHRP                  |hiking_routes_preference  0.6    |Strong Hiking Routes Preference, 8 km marked=5 km unmarked |
-|VSHRP                  |hiking_routes_preference  2.0    |Very Strong Hiking Routes Preference, 15 km marked=5 km unmarked. |
-|NHRP                  |hiking_routes_preference  0.00   |Useful for non hiking cases|
+|SHRP profiles         |hiking_routes_preference  0.6    |Strong Hiking Routes Preference, 8 km marked=5 km unmarked |
+|VSHRP profiles        |hiking_routes_preference  2.0    |Very Strong Hiking Routes Preference, 15 km marked=5 km unmarked. |
+|NHRP profiles         |hiking_routes_preference  0.00   |Useful for non hiking cases|
+
+* For the **mountain hiking**, the template uses alpine difficulty rating [SAC T scale](https://wiki.openstreetmap.org/wiki/Key:sac_scale#Values), if available. Otherwise it tries to imply SAC rating from eventually present [MTB scale](https://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) rating. 
+
+|Profile or purpose    |What to change                   |Comment                                              |
+|----------------------|---------------------------------|-----------------------------------------------------|
+|Walking               |assign   SAC_scale_limit     1   | *) to safe space, for the following profiles           |
+|                      |assign   SAC_scale_preferred 0   | it is written like limit 1 / preferred 0            |
 |Hiking                |limit 2 / preferred 1            | *)                                                    |
 |Mountain-hiking       |limit 3 / preferred 1            | *) 
 |Alpine-Easy           |limit 4 / preferred 2            | *)                                                     |
 |Alpine-Demanding      |limit 5 / preferred 3            | *)                                                     |
 |Alpine-Difficult      |limit 6 / preferred 4            | *)                                                     |
-|"Unpaved"             |assign Offroad_factor 0.5 .. 3   |[See MTB profiles](https://github.com/poutnikl/Brouter-profiles/wiki/Trekking-MTB-Profiles---legend)                                                     |
-|"Paths"               |assign path_preference 5 .. 20   |Progressively penalizes ways different to paths      |
-|Nordic_Walkings       |assign Offroad_factor 1.0        |Stronger preference of unpaved ways                  |
-
 
 * See more at 
     * [Brouter-profiles](https://github.com/poutnikl/Brouter-profiles) and
