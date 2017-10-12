@@ -1,6 +1,6 @@
 ### Hiking-Poutnik profile template
 
-* This is a development version of Hiking profile template, that may be a head of the released [Hiking profiles](https://github.com/poutnikl/Brouter-profiles/raw/master/BR-Foot-Profiles.zip). You can find its obsolete version in Brouter-web as [Hiking-beta profile](http://brouter.de/brouter/profiles2/hiking-beta.brf) ( but not in Brouter application ).
+* This is a development version of Hiking profile template, that may be a head of the released [Hiking profiles](https://github.com/poutnikl/Brouter-profiles/tree/master/HikeProfiles). It very obsolete version is present on the Brouter-web as [Hiking-beta profile](http://brouter.de/brouter/profiles2/hiking-beta.brf) ( but not in Brouter application ).
 
 * You can derive full list of generated profiles from this [Template file](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf) according the guide [Getting Profiles](https://github.com/poutnikl/Brouter-profiles/wiki/Getting-profiles)
 
