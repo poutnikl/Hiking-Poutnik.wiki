@@ -6,6 +6,8 @@
 
 * You can derive full list of generated profiles from this [Template file](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf) according the guide [Getting Profiles](https://github.com/poutnikl/Brouter-profiles/wiki/Getting-profiles)
 
+* General Walking/Hiking profiles slightly prefer marked routes and pleasant paths. The latter are not preferred too much, as e.g.  40 vs 30 km makes difference, while 4 vs 3 km does not matter.
+
 |Profile or purpose    |What to change                   |Comment                                              |
 |----------------------|---------------------------------|-----------------------------------------------------|
 |Walking               |assign   SAC_scale_limit     1   | *) to safe space, for the following profiles           |
@@ -14,11 +16,22 @@
 |Hiking                |limit 2 / preferred 1            | *)                                                                                                    |
 |"Unpaved"             |assign Offroad_factor 0.5 .. 3   |[See MTB profiles](https://github.com/poutnikl/Brouter-profiles/wiki/Trekking-MTB-Profiles---legend)                                                     |
 |"Paths"               |assign path_preference 5 .. 20   |Progressively penalizes ways different to paths      |
-|Nordic_Walkings       |assign Offroad_factor 1.0        |Stronger preference of unpaved ways                  |
+|Nordic_Walkings       |assign Offroad_factor 1.0        |Stronger preference of unpaved ways                  
+
+* **Custom outdoor use**
 
 
-* Regarding preferences of the **marked hiking routes**, see this table:    
-You can use either ready to use XXHRP profiles, or experiment with manual settings.
+|Parameter|Comment                                              
+|----------------------|-----------------------------------------------------------|
+|SAC_scale_limit         |Use optimal scale value for your purpose |
+|SAC_scale_preferred     |Use optimal scale value for your purpose |
+|Offroad_factor          | Use values >0 and <=3 to prefer unpaved ways and to penalize paved ways /roads. It also decreases the effect of elevation evaluation     |
+|path_preference         |Similar as Offroad factor, but focuses on OSM ways classes, Use values 5-20      |
+|hiking_routes_preference| See marked route table below   |
+
+
+
+* Regarding preferences of the **marked hiking routes**, see the table.  You can use either ready to use XXHRP profiles, or experiment with manual setting of "hiking_routes_preference".
 
 
 |Profile or purpose    |What to change                   |Comment                                              |
