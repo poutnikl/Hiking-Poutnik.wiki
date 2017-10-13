@@ -6,7 +6,7 @@
 
 * You can derive full list of generated profiles from this [Template file](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf) according the guide [Getting Profiles](https://github.com/poutnikl/Brouter-profiles/wiki/Getting-profiles)
 
-* General Walking/Hiking profiles slightly prefer marked routes and pleasant paths. The latter are not preferred too much, as e.g.  40 vs 30 km makes difference, while 4 vs 3 km does not matter.
+* General Walking/Hiking profiles slightly prefer marked routes and pleasant paths, but not too much, as the affordable relative detours decrease wit distance. 4 vs 3 km does not matter if nicer path is chosen. 40 vs 30 km does make the difference. 
 
 |Profile or purpose    |What to change                   |Comment                                              |
 |----------------------|---------------------------------|-----------------------------------------------------|
