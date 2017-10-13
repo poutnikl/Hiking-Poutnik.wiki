@@ -14,8 +14,8 @@
 |                      |assign   SAC_scale_preferred 0   | it is written like limit 1 / preferred 0            |
 |Walking-wet           |assign   iswet 1                 | additionally to Walking, applicable to below as well|
 |Hiking                |limit 2 / preferred 1            | *)                                                                                                    |
-|"Unpaved"             |assign Offroad_factor 0.5 .. 3   |[See MTB profiles](https://github.com/poutnikl/Brouter-profiles/wiki/Trekking-MTB-Profiles---legend)                                                     |
-|"Paths"               |assign path_preference 5 .. 20   |Progressively penalizes ways different to paths      |
+|"Unpaved"             |assign Offroad_factor 0.5 .. 3   |[See MTB profiles](https://github.com/poutnikl/Brouter-profiles/wiki/Trekking-MTB-Profiles---legend).   It is port of the orignal MTB factor from bike profiles, using categories *mainroad-paved-other-unpaved*                                                     |
+|"Paths"               |assign path_preference 5 .. 20   |Progressively penalizes ways different to paths. It may better fit to foot profiles, as it is more focused on OSM way types. Both parameters may be merged in future, for now coexist for historical reasons  |
 |Nordic_Walkings       |assign Offroad_factor 1.0        |Stronger preference of unpaved ways                  
 
 * **Custom outdoor use**
